@@ -66,6 +66,7 @@ To run the container:
 $ docker run -d eu.gcr.io/$environment/frontend-propitix:$tag-version
 ```
 
+Test Jenkins webhook. 
 Default web root:
 ```
 /usr/share/nginx/html
